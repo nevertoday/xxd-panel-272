@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 272｜Monochrome Soul: keeps the photo and reduces its most recognisable subject to one small black-ink character mark — a building with a face, an animal with a temper, an object with a mood — drawn in hand-wobbled black lines of varying weight, a little solid black fill and white negative shapes, set very small in a large empty space, with an optional tiny hand-lettered label or sound word beside it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-272 or asks for a monochrome doodle character logo, naive line-art icon or minimal emotional mark from a photo.",
-  "short_description": "单色灵魂：把照片主体收成一个有表情、有脾气的黑白手绘小角色符号",
+  "short_description": "黑墨小角色·手绘简笔画·画师签绘：把照片主体收成一个有表情、有脾气的黑白手绘小角色符号",
   "zh-CN": {
-    "name": "单色灵魂",
+    "name": "黑墨小角色·手绘简笔画·画师签绘",
+    "old_name": "单色灵魂",
+    "open": "米白纸正中缩着一只黑墨小角色，满纸就黑白两色，倒成了一个带性格的小印记。",
+    "points": [
+      {
+        "title": "翠绿鸭头压成了黑块",
+        "text": "绿头鸭那张，原本翠绿的脑袋涂黑，留出小白眼点，脖子隔出细白环。深褐胸口往下散成细黑笔触，背和肚皮大片留白。不用彩色，光靠这层黑白反差，头和身子就分得很清楚。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "背上的密刺领着视线走",
+        "text": "刺猬那张，毛刺般的短黑笔触围出了背，最先抓住你的视线。小脸大片留着白，黑线收得很稀。目光顺着密刺边缘滑下来，正好停在黑鼻头和面前那片落叶上。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "提示词里的 controlled imperfection，意思是有分寸的不规整，管的就是线条的抖动、轻重变化和局部断开。写单色符号时，先把它缩成简笔，再补上这些偏差就行。",
+    "trick_prompt": "米白纸底，单一纯黑手绘简笔小角色，大片留白；线条略微抖动、粗细变化并局部断开，少量黑块拉开反差，旁配极短手写词。",
+    "when": "照片里带点小动作的时候用：歪头的猫、啃坚果的松鼠。",
     "tagline": "把照片主体收成一个有一点表情和脾气的黑白手绘小角色。",
     "look": "原照片保留不动；主体被提炼成一个像标志一样好认的小角色：一栋带表情的房子、一只有性格的动物，或一个被拟人化的物件。只用粗细自然变化的黑线、少量黑色填充和白色负形，线条轻微抖动、不完全对称，偶尔断开。角色很小，像一枚印章或贴纸落在大片空白里，旁边可以有一句极短的手写小标签、拟声词或小注释。",
     "traits": ["单色手绘", "角色符号", "墨线涂鸦", "情绪留白", "小灵魂"],
