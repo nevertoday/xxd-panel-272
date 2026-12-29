@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 272｜Monochrome Soul: keeps the photo and reduces its most recognisable subject to one small black-ink character mark — a building with a face, an animal with a temper, an object with a mood — drawn in hand-wobbled black lines of varying weight, a little solid black fill and white negative shapes, set very small in a large empty space, with an optional tiny hand-lettered label or sound word beside it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-272 or asks for a monochrome doodle character logo, naive line-art icon or minimal emotional mark from a photo.",
+  "skill_description": "XXD Panel 272｜Black Ink Character · Hand-Drawn Line Art · Signed Sketch: keeps the photo and reduces its most recognisable subject to one small black-ink character mark — a building with a face, an animal with a temper, an object with a mood — drawn in hand-wobbled black lines of varying weight, a little solid black fill and white negative shapes, set very small in a large empty space, with an optional tiny hand-lettered label or sound word beside it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-272 or asks for a monochrome doodle character logo, naive line-art icon or minimal emotional mark from a photo. Formerly Monochrome Soul.",
   "short_description": "黑墨小角色·手绘简笔画·画师签绘：把照片主体收成一个有表情、有脾气的黑白手绘小角色符号",
   "zh-CN": {
     "name": "黑墨小角色·手绘简笔画·画师签绘",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Monochrome Soul",
+    "name": "Black Ink Character · Hand-Drawn Line Art · Signed Sketch",
+    "old_name": "Monochrome Soul",
+    "open": "A small black-ink character sits snugly in the centre of an ivory page. The whole sheet uses only black and white, yet the character becomes a little mark with personality.",
+    "points": [
+      {
+        "title": "The mallard's green head turns black",
+        "text": "In the mallard image, the bright green head is filled with black, leaving a tiny white eye dot and a thin white ring around the neck. The deep brown chest breaks into fine black strokes, while broad areas of the back and belly stay white. That black-and-white contrast alone makes the head and body easy to tell apart.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Dense spines guide the eye",
+        "text": "In the hedgehog image, short black strokes like spines outline the back and catch your eye first. Most of its small face is left white, with just a few black lines. Your gaze follows the dense line of spines down and comes to rest on the black nose and the fallen leaf in front.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "In the prompt, “controlled imperfection” means keeping irregularity in check. It guides the lines' wobble, changes in weight and occasional breaks. For a monochrome symbol, first reduce it to a simple line drawing, then add those small variations.",
+    "trick_prompt": "Ivory paper background, a single simple black-ink character drawn by hand in a sketchy line style, large areas of white space; slightly wobbly lines with varied thickness and occasional breaks, a few black fills for contrast, a very short handwritten word beside it.",
+    "when": "Use it when a photo has a small gesture: a cat tilting its head, or a squirrel nibbling a nut.",
     "tagline": "Turns the subject of your photo into one small black-and-white hand-drawn character with a hint of mood.",
     "look": "Your photo stays as it is; the subject becomes one small character as easy to recognise as a logo: a building with a face, an animal with a temper, an object given a personality. It is drawn only in black lines of naturally varying weight, a little solid black and white negative shapes, with a slight wobble, imperfect symmetry and the odd broken line. The character is tiny, like a stamp or sticker in a wide empty space, with perhaps one very short handwritten tag, sound word or note beside it.",
     "traits": ["Monochrome doodle", "Character mark", "Ink line art", "Emotional whitespace", "Tiny soul"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "モノクロの小さな魂",
-    "tagline": "写真の主役を、少し表情と気分のある白黒の手描きキャラクターにします。",
+    "name": "黒い小キャラ・手描きの簡略画・作家のサイン入り絵",
+    "old_name": "モノクロの小さな魂",
+    "open": "生成り色の紙の真ん中に、黒インクの小さなキャラクターがちょこんといます。紙いっぱいに使われているのは白と黒の2色だけ。それでも、個性のある小さな印のように見えます。",
+    "points": [
+      {
+        "title": "鮮やかな緑の頭が黒い塊に",
+        "text": "マガモの絵では、もともと鮮やかな緑の頭が黒く塗られ、小さな白い目が残されています。首には細い白い輪が入り、濃い茶色の胸元は、下に向かって細かな黒い筆触にほどけています。背中とお腹は大きく白く残されています。色を使わなくても、この白黒のコントラストだけで頭と体がくっきり分かれます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "背中の密な針が視線を導く",
+        "text": "ハリネズミの絵では、針のような短い黒い筆跡が背中を囲み、まず目を引きます。小さな顔は大きく白く残し、黒い線はまばらです。視線は密な針の並びに沿って下り、黒い鼻先と目の前の落ち葉でちょうど止まります。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "プロンプトにある controlled imperfection は、ほどよく整いすぎないことです。線の揺れや太さの変化、ところどころ線を切る具合を調整します。単色の記号を描くときは、まず簡略化した線画にしてから、こうした揺らぎを加えます。",
+    "trick_prompt": "生成り色の紙、黒1色の手描きの簡略な小さなキャラクター、大きな余白。線は少し揺れ、太さに変化をつけ、ところどころ途切れさせる。少量の黒い塊でコントラストをつけ、そばにごく短い手書きの言葉を添える。",
+    "when": "写真にちょっとした動きがあるときに使います。首をかしげる猫や、木の実をかじるリスなどです。",
+    "tagline": "写真の主役を、少し表情や気分のある白黒の手描きキャラクターにします。",
     "look": "元の写真はそのまま残し、主役をロゴのように見分けやすい小さなキャラクターにまとめます。表情のある建物、性格のある動物、擬人化された小物などです。描くのは太さが自然に揺れる黒い線、少しの黒ベタ、白い抜きの形だけで、線はわずかに震え、左右非対称で、ところどころ途切れます。キャラクターはとても小さく、はんこやシールのように広い余白に置かれ、そばに短い手書きのラベル、擬音語、メモが添えられることもあります。",
-    "traits": ["モノクロ手描き", "キャラクター記号", "墨線の落書き", "感情の余白", "小さな魂"],
+    "traits": ["単色の手描き", "キャラクターのシンボル", "墨線の落書き", "感情をにじませる余白", "個性のある小さなキャラクター"],
     "good": [
       "性格や気分が読み取れるひとつの主役：あくびする猫、首をかしげる犬、うつむく人",
       "表情のある小さなキャラクターにしやすい形の建物や物：古い時計塔、使い込んだ椅子、やかん",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "단색 영혼",
-    "tagline": "사진 속 주인공을 약간의 표정과 성깔이 있는 흑백 손그림 캐릭터 하나로 바꿉니다.",
+    "name": "검은 먹 캐릭터 · 손그림 선화 · 작가의 친필 드로잉",
+    "old_name": "단색 영혼",
+    "open": "미색 종이 한가운데에 검은 먹 캐릭터 하나가 웅크려 있어요. 종이 위에 검정과 흰색만 있는데도, 개성 있는 작은 표식이 됐어요.",
+    "points": [
+      {
+        "title": "초록 오리 머리가 검은 덩어리로",
+        "text": "청둥오리 그림에서는 원래 선명한 초록이던 머리를 검게 칠하고, 작은 흰 눈점과 목의 가느다란 흰 고리를 남겼어요. 짙은 갈색 가슴은 아래로 갈수록 가느다란 검은 붓자국으로 흩어지고, 등과 배는 넓은 여백으로 남겼어요. 색을 쓰지 않아도 이 흑백 대비만으로 머리와 몸이 또렷이 나뉘어요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "등의 빽빽한 가시가 시선을 끌어요",
+        "text": "고슴도치 그림에서는 가시 같은 짧은 검은 붓자국이 등을 둘러싸며 가장 먼저 시선을 붙잡아요. 작은 얼굴은 넓게 흰색으로 남기고 검은 선은 드문드문 그었어요. 시선은 빽빽한 가시 가장자리를 따라 내려와 검은 코와 앞에 놓인 낙엽에서 멈춰요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "프롬프트의 controlled imperfection은 적당히 불규칙한 상태를 말해요. 선이 흔들리고 굵기가 달라지며 일부가 끊기는 느낌을 더하는 표현이에요. 단색 기호를 그릴 때는 먼저 간단한 선화로 줄인 다음 이런 편차를 더하면 돼요.",
+    "trick_prompt": "미색 종이 바탕, 순수한 검은색 한 가지로 그린 손그림 단순 선화 캐릭터 하나, 넓은 여백; 선은 약간 흔들리고 굵기가 달라지며 일부 끊김, 적은 검은 면으로 대비를 만들고 아주 짧은 손글씨 단어를 곁들임.",
+    "when": "사진에 작은 동작이 있을 때 써요: 고개를 갸웃한 고양이, 견과류를 갉아 먹는 다람쥐.",
+    "tagline": "사진 속 대상을 살짝 표정과 성격이 느껴지는 작은 흑백 손그림 캐릭터 하나로 바꿔요.",
     "look": "원본 사진은 그대로 두고, 주인공을 로고처럼 알아보기 쉬운 작은 캐릭터로 줄입니다. 표정이 있는 건물, 성격이 드러나는 동물, 의인화된 물건 같은 식입니다. 굵기가 자연스럽게 변하는 검은 선과 약간의 검은 채움, 흰 여백 형태만 쓰며, 선은 살짝 떨리고 좌우가 완전히 같지 않고 군데군데 끊깁니다. 캐릭터는 아주 작아서 도장이나 스티커처럼 넓은 여백에 놓이고, 옆에 아주 짧은 손글씨 라벨이나 의성어, 메모가 붙기도 합니다.",
-    "traits": ["단색 손그림", "캐릭터 심벌", "잉크 낙서", "감정의 여백", "작은 영혼"],
+    "traits": ["단색 손그림", "캐릭터 기호", "먹선 낙서", "감정을 담은 여백", "작은 생명력"],
     "good": [
       "성격이나 기분이 읽히는 주인공 하나: 하품하는 고양이, 고개를 갸웃한 강아지, 고개 숙인 사람",
       "표정 있는 캐릭터로 만들기 좋은 윤곽의 건물이나 물건: 오래된 시계탑, 낡은 의자, 주전자",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الروح أحادية اللون",
-    "tagline": "يحوّل العنصر الرئيسي في صورتك إلى شخصية صغيرة مرسومة باليد بالأبيض والأسود، فيها شيء من المزاج والطبع.",
+    "name": "شخصية صغيرة بالحبر الأسود · رسم يدوي بسيط · رسم بتوقيع فنان",
+    "old_name": "الروح أحادية اللون",
+    "open": "في وسط الورق بلون العاج، تجلس شخصية صغيرة مرسومة بالحبر الأسود منكمشةً. لا يظهر على الورقة سوى الأسود والأبيض، فتبدو كعلامة صغيرة ذات شخصية.",
+    "points": [
+      {
+        "title": "تحوّل رأس البط الأخضر إلى كتلة سوداء",
+        "text": "في صورة البط البري، يُلوَّن الرأس الذي كان أخضر زمردياً بالأسود، مع نقطة بيضاء صغيرة للعين وحلقة بيضاء رفيعة حول الرقبة. ويتحوّل الصدر البني الداكن إلى ضربات سوداء دقيقة، بينما تبقى مساحات واسعة من الظهر والبطن بيضاء. من دون ألوان، يكفي هذا التباين بين الأسود والأبيض لتمييز الرأس عن الجسم بوضوح.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "الأشواك الكثيفة على الظهر تقود النظر",
+        "text": "في صورة القنفذ، تحيط ضربات سوداء قصيرة تشبه الأشواك بظهره، فتجذب النظر أولاً. ويظل معظم الوجه أبيض، مع خطوط سوداء قليلة. تنزلق العين بمحاذاة حافة الأشواك الكثيفة، لتتوقف تماماً عند الأنف الأسود والورقة المتساقطة أمامه.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "في الموجّه، تعني عبارة controlled imperfection «عدم انتظام مضبوطاً». وهي تضبط اهتزاز الخطوط وتفاوت سماكتها وانقطاعها في مواضع. عند رسم رمز أحادي اللون، حوّله أولاً إلى رسم خطي بسيط، ثم أضف هذه الاختلافات.",
+    "trick_prompt": "خلفية ورقية بلون العاج، شخصية صغيرة مرسومة يدوياً بخطوط بسيطة وبالأسود الخالص وحده، مع مساحة بيضاء واسعة؛ خطوط غير منتظمة قليلاً، متفاوتة السمك وتنقطع في مواضع، وبضع مساحات سوداء تزيد التباين، وإلى جانبها كلمة قصيرة جداً مكتوبة باليد.",
+    "when": "تصلح هذه الطريقة حين تُظهر الصورة حركة صغيرة: قطة تميل برأسها، أو سنجاب يقضم جوزة.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى شخصية صغيرة مرسومة باليد بالأبيض والأسود، لها تعبير بسيط وشيء من الشخصية.",
     "look": "تبقى صورتك كما هي، ويُختصر عنصرها الرئيسي في شخصية صغيرة يسهل تمييزها كالشعار: مبنى له وجه، أو حيوان له طبع، أو غرض صار له مزاج. يُرسم بخطوط سوداء يتفاوت سمكها طبيعياً، مع قليل من التعبئة السوداء وأشكال سالبة بيضاء، والخط فيه ارتعاش خفيف وعدم تماثل وانقطاعات متفرقة. تبقى الشخصية صغيرة جداً كختم أو ملصق في مساحة فارغة واسعة، وقد تُضاف بجانبها عبارة قصيرة جداً بخط اليد أو كلمة صوتية أو ملاحظة صغيرة.",
-    "traits": ["رسم يدوي أحادي اللون", "رمز شخصية", "خربشة بالحبر", "فراغ عاطفي", "روح صغيرة"],
+    "traits": ["رسم يدوي أحادي اللون", "رمز لشخصية", "خربشة بخطوط الحبر", "فراغ يوحي بالمشاعر", "روح صغيرة"],
     "good": [
       "عنصر واحد يظهر طبعه أو مزاجه: قطة تتثاءب، كلب يميل برأسه، شخص مطأطئ الرأس",
       "مبانٍ أو أغراض ذات شكل مميز يمكن أن تصير شخصية صغيرة: برج ساعة قديم، كرسي مستعمل، إبريق",

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 272｜Monochrome Soul
+# XXD Panel 272｜Black Ink Character · Hand-Drawn Line Art · Signed Sketch
 
 **Turns the subject of your photo into one small black-and-white hand-drawn character with a hint of mood.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A small black-ink character sits snugly in the centre of an ivory page. The whole sheet uses only black and white, yet the character becomes a little mark with personality.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The mallard&#x27;s green head turns black"><br><strong>The mallard's green head turns black</strong><br>In the mallard image, the bright green head is filled with black, leaving a tiny white eye dot and a thin white ring around the neck. The deep brown chest breaks into fine black strokes, while broad areas of the back and belly stay white. That black-and-white contrast alone makes the head and body easy to tell apart.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Dense spines guide the eye"><br><strong>Dense spines guide the eye</strong><br>In the hedgehog image, short black strokes like spines outline the back and catch your eye first. Most of its small face is left white, with just a few black lines. Your gaze follows the dense line of spines down and comes to rest on the black nose and the fallen leaf in front.</td>
+  </tr>
+</table>
+
+**Steal this trick:** In the prompt, “controlled imperfection” means keeping irregularity in check. It guides the lines' wobble, changes in weight and occasional breaks. For a monochrome symbol, first reduce it to a simple line drawing, then add those small variations.
+
+Copy this line:
+
+> Ivory paper background, a single simple black-ink character drawn by hand in a sketchy line style, large areas of white space; slightly wobbly lines with varied thickness and occasional breaks, a few black fills for contrast, a very short handwritten word beside it.
+
+**When to use it:** Use it when a photo has a small gesture: a cat tilting its head, or a squirrel nibbling a nut.
+
+**Formerly:** Monochrome Soul<br>**Keywords:** Monochrome doodle · Character mark · Ink line art · Emotional whitespace · Tiny soul
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 272 prompt.
 
-- **What it looks like:** Your photo stays as it is; the subject becomes one small character as easy to recognise as a logo: a building with a face, an animal with a temper, an object given a personality. It is drawn only in black lines of naturally varying weight, a little solid black and white negative shapes, with a slight wobble, imperfect symmetry and the odd broken line. The character is tiny, like a stamp or sticker in a wide empty space, with perhaps one very short handwritten tag, sound word or note beside it.
-- **Keywords:** Monochrome doodle · Character mark · Ink line art · Emotional whitespace · Tiny soul
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
